@@ -18,14 +18,26 @@
     player.src = embed || link;
     player.title = frame.dataset.title;
     if (embed) {
+      // YouTube Shorts are upright.
+      frame.classList.toggle("tall", link.includes("/shorts/"));
       player.allow = "fullscreen; picture-in-picture; encrypted-media";
       player.allowFullscreen = true;
     } else {
       player.controls = true;
       player.preload = "metadata";
     }
-    frame.replaceChildren(player);
     const section = frame.closest("[data-needs-video]");
+    const poster = [...frame.childNodes];
+    // A video filmed with the phone upright gets an upright frame.
+    player.addEventListener("loadedmetadata", () => {
+      frame.classList.toggle("tall", player.videoHeight > player.videoWidth);
+    });
+    // If the file is missing, the page goes back to how it was without a video.
+    player.addEventListener("error", () => {
+      frame.replaceChildren(...poster);
+      if (section) section.hidden = true;
+    });
+    frame.replaceChildren(player);
     if (section) section.hidden = false;
   }
 

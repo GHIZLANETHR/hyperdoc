@@ -111,3 +111,4 @@ button{font:inherit;cursor:pointer}
 .pause{min-height:44px;padding:0 18px;border:2px solid #ffffff88;border-radius:6px;background:none;color:#fff;font-weight:600}
 .pause:hover{background:#ffffff1f}
 @media(max-width:820px){.hero .two{grid-template-columns:minmax(0,1fr)}}
+.video.tall,.watch .video.tall{aspect-ratio:9/16;width:min(100%,calc(80vh*9/16));margin-inline:auto}
