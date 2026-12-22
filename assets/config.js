@@ -3,7 +3,7 @@
 // While "intro" is empty, the home page hides the video section.
 // While "resume" or "pitch" is empty, its page shows a poster.
 window.HYPERDOC_VIDEOS = {
-  intro: "videos/intro.mp4",   // home page: one-minute presentation of the hyperdoc
-  resume: "videos/resume.mp4",  // video 1: video resume, one minute
-  pitch: "videos/pitch.mp4"    // video 2: pitch, three minutes maximum
+  intro: "videos/intro",   // home page: one-minute presentation of the hyperdoc
+  resume: "videos/resume",  // video 1: video resume, one minute
+  pitch: "videos/pitch"    // video 2: pitch, three minutes maximum
 };
