@@ -1,9 +1,5 @@
-// Paste your video links here once the videos are recorded.
-// Accepted: a YouTube link, a Google Drive link, or a file such as "videos/intro.mp4".
-// While "intro" is empty, the home page hides the video section.
-// While "resume" or "pitch" is empty, its page shows a poster.
 window.HYPERDOC_VIDEOS = {
-  intro: "videos/intro",   // home page: one-minute presentation of the hyperdoc
-  resume: "videos/resume",  // video 1: video resume, one minute
-  pitch: "videos/pitch"    // video 2: pitch, three minutes maximum
+  intro: "https://youtu.be/LIEN_VIDEO_GENERALE",
+  resume: "https://youtube.com/shorts/yVDysinqLYc?feature=share",
+  pitch: "https://youtube.com/shorts/1ME86uhXxn4?feature=share"
 };
